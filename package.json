@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "playwright": "^1.49.0",
-    "vite": "^6.0.0"
+    "vite": "^6.4.6"
   },
   "description": "A three-stage mechanical climbing puzzle built with Gemini 4, Blender and Three.js."
 }
